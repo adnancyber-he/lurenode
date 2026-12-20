@@ -1,0 +1,11 @@
+listen_address: "0.0.0.0"
+log_path: "logs/honeypot.log"
+api_address: "127.0.0.1:8081"
+ssh_port: 2222
+http_port: 8080
+ftp_port: 2121
+telnet_port: 2323
+mysql_port: 33060
+max_connections: 200
+connection_timeout_seconds: 30
+log_level: "info"
